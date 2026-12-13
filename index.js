@@ -8,7 +8,7 @@ const cors = require("cors");
 const router = require("./routes/router");
 
 const sequelize = require("./db");
-const PORT = process.env.PORT;
+const PORT = process.env.PORT || 5000;
 const app = express();
 
 const options = {
